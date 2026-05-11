@@ -1,0 +1,120 @@
+export default function AILanguageTranslator() {
+  const languages = [
+    "English",
+    "Indonesia",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Arabic",
+    "French",
+    "German",
+    "Spanish",
+    "Russian",
+    "Thai",
+    "Hindi",
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-100 p-6 flex items-center justify-center">
+      <div className="w-full max-w-5xl bg-white rounded-3xl shadow-2xl p-8">
+        <div className="text-center mb-8">
+          <h1 className="text-4xl font-bold mb-2">AI Language Translator</h1>
+          <p className="text-gray-500">
+            Translate all languages instantly using AI
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-6">
+          {/* Input Section */}
+          <div className="bg-gray-50 rounded-2xl p-5 border">
+            <div className="flex justify-between items-center mb-4">
+              <select className="p-2 rounded-xl border w-40">
+                {languages.map((lang) => (
+                  <option key={lang}>{lang}</option>
+                ))}
+              </select>
+
+              <button className="px-4 py-2 bg-black text-white rounded-xl hover:scale-105 transition">
+                Detect AI
+              </button>
+            </div>
+
+            <textarea
+              placeholder="Type text here..."
+              className="w-full h-64 p-4 rounded-2xl border resize-none focus:outline-none focus:ring-2 focus:ring-black"
+            />
+
+            <div className="flex justify-between mt-4">
+              <button className="px-5 py-2 rounded-xl border hover:bg-gray-200 transition">
+                Clear
+              </button>
+
+              <button className="px-5 py-2 bg-black text-white rounded-xl hover:scale-105 transition">
+                Translate
+              </button>
+            </div>
+          </div>
+
+          {/* Output Section */}
+          <div className="bg-gray-50 rounded-2xl p-5 border">
+            <div className="flex justify-between items-center mb-4">
+              <select className="p-2 rounded-xl border w-40">
+                {languages.map((lang) => (
+                  <option key={lang}>{lang}</option>
+                ))}
+              </select>
+
+              <button className="px-4 py-2 bg-black text-white rounded-xl hover:scale-105 transition">
+                Voice AI
+              </button>
+            </div>
+
+            <textarea
+              placeholder="Translation result..."
+              className="w-full h-64 p-4 rounded-2xl border resize-none focus:outline-none focus:ring-2 focus:ring-black"
+            />
+
+            <div className="flex justify-between mt-4">
+              <button className="px-5 py-2 rounded-xl border hover:bg-gray-200 transition">
+                Copy
+              </button>
+
+              <button className="px-5 py-2 bg-black text-white rounded-xl hover:scale-105 transition">
+                Download
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Features */}
+        <div className="grid md:grid-cols-3 gap-5 mt-10">
+          <div className="bg-black text-white rounded-2xl p-5 shadow-lg">
+            <h2 className="text-xl font-semibold mb-2">AI Translation</h2>
+            <p className="text-sm text-gray-300">
+              Smart AI translation with high accuracy.
+            </p>
+          </div>
+
+          <div className="bg-white border rounded-2xl p-5 shadow-lg">
+            <h2 className="text-xl font-semibold mb-2">Voice Support</h2>
+            <p className="text-sm text-gray-500">
+              Translate speech into multiple languages.
+            </p>
+          </div>
+
+          <div className="bg-white border rounded-2xl p-5 shadow-lg">
+            <h2 className="text-xl font-semibold mb-2">Multi Language</h2>
+            <p className="text-sm text-gray-500">
+              Supports almost all popular world languages.
+            </p>
+          </div>
+        </div>
+
+        {/* Footer */}
+        <div className="text-center mt-10 text-gray-400 text-sm">
+          Created with AI Translator Web App
+        </div>
+      </div>
+    </div>
+  );
+}
